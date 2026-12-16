@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book an astrology appointment in Kolkata | Savera Gems</title>
+<meta name="claude:search" content="Choose an astrologer and a time at Savera Gems, 29B Zakaria Street, Kolkata.">
+<meta name="description" content="Choose an astrologer and a time at Savera Gems, 29B Zakaria Street, Kolkata.">
+<meta name="theme-color" content="#F5F1E9">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500&family=Anek+Devanagari:wght@400;500&family=Anek+Latin:wght@400;500&family=Bodoni+Moda:opsz,wght@6..96,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="book">
+<main id="main">
+<div class="head"><h1>Book an astrology appointment</h1><p>Choose an astrologer, pick a time and share your birth details. All appointments are at 29B Zakaria Street, Kolkata.</p></div><section class="people" id="people" aria-label="Astrologers"></section><div class="panel" id="flow">
+ <div class="with"><div><b id="withName"></b><span id="withFee"></span></div></div>
+ <ol id="steps"><li aria-current="step">Day and time</li><li>Your details</li><li>Your request</li></ol>
+ <form id="book" novalidate>
+  <div class="step"><h2>When suits you?</h2>
+   <p class="note" id="sample" hidden>Sample times. We confirm yours when we reply.</p>
+   <fieldset><legend>Day</legend><div class="pick" id="days"></div></fieldset>
+   <fieldset><legend>Time</legend><div class="pick" id="times"></div></fieldset>
+   <div class="actions"><button class="btn">Continue</button></div></div>
+  <div class="step"><h2>Tell us about you</h2>
+   <div class="grid2">
+    <label>Name<input name="name" autocomplete="name"></label>
+    <label>Mobile number<input name="phone" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national"></label>
+    <label>Date of birth<input name="dob" type="date"></label>
+    <label>Time of birth, if known<input name="tob" type="time"></label>
+    <label class="wide">Place of birth<input name="pob"></label>
+    <label class="wide">Your question (optional)<textarea name="ask" rows="3" maxlength="400"></textarea></label></div>
+   <div class="actions"><button class="btn">Review request</button><button type="button" class="btn ghost" data-back>Back</button></div></div>
+  <div class="step"><h2>Check and send</h2><div id="slip"></div><div class="actions"><button type="button" class="btn ghost" data-back>Change details</button></div></div>
+ </form>
+ <p class="err" id="bookErr" role="alert"></p>
+</div>
+<section class="school"><div><h2>Before you book</h2><p>Plain answers.</p></div><div class="facts-list">
+<details><summary>What should I keep ready?</summary><p>Your date of birth, the place you were born, and the time of birth if you know it.</p></details>
+<details><summary>Do I have to buy a stone?</summary><p>No. The fee is for the consultation.</p></details>
+<details><summary>Is a result guaranteed?</summary><p>No. Gemstones are worn by tradition and belief. They are not medical, legal or financial advice.</p></details>
+<details><summary>When is my time confirmed?</summary><p>Only after we reply to you. Filling the form does not book the slot.</p></details></div></section>
+</main>
+<script src="gsap.min.js"></script><script src="ScrollTrigger.min.js"></script><script src="SplitText.min.js"></script><script src="three.min.js"></script><script src="vanta.fog.min.js"></script><script src="astrologers.js"></script><script src="site.js"></script>
+</body>
+</html>
